@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehmet Emin Hakkoymaz</title>
+<meta name="description" content="Bilgisayar mühendisi Mehmet Emin Hakkoymaz: profil, deneyim, eğitim ve yayındaki uygulamaları. / Computer engineer Mehmet Emin Hakkoymaz: profile, experience, education and published apps.">
+<meta property="og:title" content="Mehmet Emin Hakkoymaz">
+<meta property="og:description" content="Bilgisayar mühendisi. Profilim, deneyimim, eğitimim ve yayındaki uygulamalarım.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mehmeteminhakkoymaz.github.io/">
+<meta property="og:image" content="https://mehmeteminhakkoymaz.github.io/img/paylasim.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Dil: adres (?lang=en) > son seçim > tarayıcı dili. JavaScript kapalıysa sayfa Türkçe kalır.
+  {
+    let l = new URLSearchParams(location.search).get('lang');
+    try { l = l || localStorage.getItem('lang'); } catch {}
+    l = l || (navigator.language || 'tr').slice(0, 2);
+    document.documentElement.lang = l === 'tr' ? 'tr' : 'en';
+    document.documentElement.classList.add('js');
+  }
+</script>
+</head>
+<body>
+
+<div class="bar">
+  <nav>
+    <a class="me" href="#top">Mehmet Emin</a>
+    <div class="links">
+      <a href="#profil"><span lang="tr">Profil</span><span lang="en">Profile</span></a>
+      <a href="#uygulamalar"><span lang="tr">Uygulamalar</span><span lang="en">Apps</span></a>
+      <a href="#teknolojiler"><span lang="tr">Teknolojiler</span><span lang="en">Tech</span></a>
+      <a href="#iletisim"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
+    </div>
+    <button id="dil" type="button"><span lang="tr">English</span><span lang="en">Türkçe</span></button>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="intro" id="top">
+    <h1>Mehmet Emin Hakkoymaz</h1>
+    <p lang="tr">Bilgisayar mühendisiyim. Mersin Üniversitesi Bilgisayar Mühendisliği bölümünden 2026 yılında mezun oldum. Aynı üniversitede Yapay Zekâ ve Akıllı Sistemler üzerine tezli yüksek lisans yapıyorum. Geliştirdiğim üç uygulama Google Play ve Microsoft Store'da yayında.</p>
+    <p lang="en">I'm a computer engineer. I graduated from the Computer Engineering department of Mersin University in 2026 and am pursuing a master's degree with thesis in Artificial Intelligence and Intelligent Systems at the same university. Three applications I developed are available on Google Play and the Microsoft Store.</p>
+    <div class="row">
+      <a class="btn" href="#uygulamalar"><span lang="tr">Uygulamalar</span><span lang="en">Applications</span></a>
+      <a class="btn line" href="https://www.linkedin.com/in/mehmeteminhakkoymaz">LinkedIn</a>
+      <a class="btn line" href="https://github.com/MehmetEminHakkoymaz">GitHub</a>
+      <a class="btn line" href="mailto:mehmeteminhakkoymaz@gmail.com"><span lang="tr">E-posta</span><span lang="en">Email</span></a>
+    </div>
+  </div>
+
+  <div class="desk">
+    <a class="screen s1" href="#denkivo"><img src="img/denkivo-windows-tr.webp" data-l="img/denkivo-windows-" width="1500" height="806" alt="Denkivo, Windows"></a>
+    <a class="screen s2" href="#monilivo"><img src="img/monilivo-main-tr.webp" data-l="img/monilivo-main-" width="1264" height="881" alt="Monilivo, Windows"></a>
+    <a class="phone s3" href="#starlit"><img src="img/starlit-level-tr.webp" data-l="img/starlit-level-" width="560" height="996" alt="Starlit Arrows, Android"></a>
+  </div>
+</header>
+
+<main>
+
+<section class="plain" id="profil">
+  <div class="wrap">
+    <h2><span lang="tr">Profil</span><span lang="en">Profile</span></h2>
+    <p class="lead" lang="tr">C#, .NET ve WPF ile Windows, Java ile Windows ve Android uygulamaları, Unity ile mobil oyun geliştiriyorum. Sancaktar Mekatronik'te bir Ar-Ge projesi olan biyoreaktörün kontrol yazılımını full stack olarak geliştirdim. Ana dilim Türkçe, İngilizce seviyem orta üstü.</p>
+    <p class="lead" lang="en">I develop Windows applications with C#, .NET and WPF, Windows and Android applications with Java, and mobile games with Unity. At Sancaktar Mekatronik I did the full stack development of the control software for a bioreactor, an R&amp;D project. My native language is Turkish and my English is upper-intermediate.</p>
+    <div class="cv">
+      <div>
+        <h3><span lang="tr">Deneyim</span><span lang="en">Experience</span></h3>
+        <ol>
+          <li>
+            <h4>Sancaktar Mekatronik</h4>
+            <p class="when"><span lang="tr">Full Stack Developer, Eki 2024 – Haz 2025</span><span lang="en">Full Stack Developer, Oct 2024 – Jun 2025</span><br><span lang="tr">Yazılım stajyeri, Tem – Eyl 2024</span><span lang="en">Software intern, Jul – Sep 2024</span></p>
+            <p><span lang="tr">WPF, .NET ve XAML kullanarak biyoreaktörü kontrol eden yazılımı full stack olarak geliştirdim. Üç kişilik Ar-Ge ekibinde bir elektronik ve bir mekatronik mühendisiyle birlikte çalıştım. Yazılım, cihaz üzerinde TÜBİTAK hakemleri eşliğinde çalıştırıldı ve proje tamamlandı.</span><span lang="en">I did the full stack development of the software that controls the bioreactor, using WPF, .NET and XAML. I worked in a three-person R&amp;D team with an electronics engineer and a mechatronics engineer. The software was run on the device in the presence of TÜBİTAK reviewers, and the project was completed.</span></p>
+            <ul lang="tr">
+              <li>Dokunmatik ekrana uygun, 23 sayfadan oluşan kullanıcı arayüzünü geliştirdim</li>
+              <li>Seri port üzerinden, CRC hata kontrollü paketlerle cihaz haberleşmesini sağladım</li>
+              <li>Sıcaklık, pH, çözünmüş oksijen, karıştırıcı ve pompalar için PID ve alarm ayar ekranlarını geliştirdim</li>
+              <li>Süreç verilerinin SQLite veritabanına kaydedilmesini ve Excel dosyası olarak dışa aktarılmasını sağladım</li>
+            </ul>
+            <ul lang="en">
+              <li>Developed a user interface of 23 pages, designed for touch screens</li>
+              <li>Implemented serial communication with the device, using packets with CRC error checking</li>
+              <li>Developed the PID and alarm settings screens for temperature, pH, dissolved oxygen, the stirrer and the pumps</li>
+              <li>Implemented process data logging in SQLite and export to Excel</li>
+            </ul>
+          </li>
+          <li>
+            <h4><span lang="tr">Mersin Üniversitesi</span><span lang="en">Mersin University</span></h4>
+            <p class="when"><span lang="tr">Öğrenci asistanı, Kas 2022 – Şub 2023</span><span lang="en">Student assistant, Nov 2022 – Feb 2023</span></p>
+            <p><span lang="tr">Üniversite laboratuvarlarında yarı zamanlı olarak görev yaptım.</span><span lang="en">Worked part-time in the university laboratories.</span></p>
+          </li>
+        </ol>
+      </div>
+      <div>
+        <h3><span lang="tr">Eğitim</span><span lang="en">Education</span></h3>
+        <ol>
+          <li>
+            <h4><span lang="tr">Yapay Zekâ ve Akıllı Sistemler</span><span lang="en">Artificial Intelligence and Intelligent Systems</span></h4>
+            <p class="when"><span lang="tr">2026 – devam ediyor</span><span lang="en">2026 – present</span></p>
+            <p><span lang="tr">Tezli yüksek lisans, Mersin Üniversitesi</span><span lang="en">Master's degree with thesis, Mersin University</span></p>
+          </li>
+          <li>
+            <h4><span lang="tr">Bilgisayar Mühendisliği</span><span lang="en">Computer Engineering</span></h4>
+            <p class="when">2020 – 2026</p>
+            <p><span lang="tr">Lisans, Mersin Üniversitesi</span><span lang="en">Bachelor's degree, Mersin University</span></p>
+          </li>
+          <li>
+            <h4><span lang="tr">Türkiye Siber Vatan Programı</span><span lang="en">Türkiye Siber Vatan cybersecurity program</span></h4>
+            <p class="when"><span lang="tr">Ara 2025 – May 2026</span><span lang="en">Dec 2025 – May 2026</span></p>
+            <p><span lang="tr">CTF seçme sınavını kazanarak sızma testi ve web güvenliği eğitimlerine katıldım. Eğitimlerde Nmap, Metasploit ve Burp Suite kullandım.</span><span lang="en">Passed the CTF selection exam and took part in training in penetration testing and web security, using Nmap, Metasploit and Burp Suite.</span></p>
+          </li>
+          <li>
+            <h4><span lang="tr">Yapay Zekâ Yaz Kampı</span><span lang="en">AI Summer Camp</span></h4>
+            <p class="when">2025</p>
+            <p>Miuul</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="apps" id="uygulamalar">
+  <div class="wrap">
+  <h2><span lang="tr">Uygulamalar</span><span lang="en">Applications</span></h2>
+
+  <article class="app starlit" id="starlit">
+    <div class="head">
+      <div class="txt">
+        <h3><img src="img/starlit-icon.webp" width="56" height="56" alt="">Starlit Arrows</h3>
+        <p class="lead" lang="tr">Unity ile geliştirdiğim Android bulmaca oyunu. Oyuncu, okları doğru sırayla tahtadan çıkarır; tamamlanan her bölüm gökyüzü haritasında bir yıldızı aydınlatır.</p>
+        <p class="lead" lang="en">An Android puzzle game I developed with Unity. The player clears the arrows from the board in the correct order, and each completed level lights a star on the sky map.</p>
+        <p class="stack">Unity 6 · C# · Android</p>
+        <div class="row">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.hakkoymazstudio.starlitarrows"><span lang="tr">Google Play'de aç</span><span lang="en">Get it on Google Play</span></a>
+          <button class="more" type="button" aria-expanded="false" aria-controls="starlit-ayrinti"><span class="ac"><span lang="tr">Ayrıntılar</span><span lang="en">Details</span></span><span class="kapat"><span lang="tr">Kapat</span><span lang="en">Close</span></span></button>
+        </div>
+        <p class="since"><span lang="tr">Aralık 2026'dan beri yayında</span><span lang="en">Live since December 2026</span></p>
+      </div>
+      <div class="pic">
+        <div class="phone"><img src="img/starlit-sky-tr.webp" data-l="img/starlit-sky-" width="560" height="996" alt="" loading="lazy"></div>
+        <div class="phone"><img src="img/starlit-level-tr.webp" data-l="img/starlit-level-" width="560" height="996" alt="" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="panel" id="starlit-ayrinti"><div><div class="detail">
+      <div>
+    <dl class="nums">
+      <div><dt>556</dt><dd><span lang="tr">bölüm, her biri gerçek bir yıldıza karşılık gelir</span><span lang="en">levels, each corresponding to a real star</span></dd></div>
+      <div><dt>88</dt><dd><span lang="tr">takımyıldız, gerçek yıldız konumlarıyla</span><span lang="en">constellations with real star positions</span></dd></div>
+      <div><dt>9</dt><dd><span lang="tr">gerçek meteor yağmuru, gerçekleştiği haftada oyunda yer alır</span><span lang="en">real meteor showers, featured in the week each one occurs</span></dd></div>
+    </dl>
+        <p class="how" lang="tr">Oyun kurallarını Unity'den bağımsız bir C# katmanında geliştirdim. Bulmacalar ve bölüm üretici, oyun motoru çalıştırılmadan otomatik testlerle kontrol ediliyor.</p>
+        <p class="how" lang="en">I developed the game rules in a C# layer independent of Unity. The puzzles and the level generator are checked by automated tests without running the game engine.</p>
+      </div>
+      <div class="phones">
+        <div class="phone"><img src="img/starlit-star-card-tr.webp" data-l="img/starlit-star-card-" width="560" height="996" alt="" loading="lazy"></div>
+        <div class="phone"><img src="img/starlit-celebration-tr.webp" data-l="img/starlit-celebration-" width="560" height="996" alt="" loading="lazy"></div>
+        <div class="phone"><img src="img/starlit-daily-tr.webp" data-l="img/starlit-daily-" width="560" height="996" alt="" loading="lazy"></div>
+      </div>
+    </div></div></div>
+  </article>
+
+  <article class="app denkivo" id="denkivo">
+    <div class="head">
+      <div class="txt">
+        <h3><img src="img/denkivo-icon.webp" width="56" height="56" alt="">Denkivo</h3>
+        <p class="lead" lang="tr">Java ile geliştirdiğim yöneylem araştırması uygulaması. Problemleri çevrimdışı çözer, çözümün her adımını ve sonucun doğrulamasını gösterir.</p>
+        <p class="lead" lang="en">An operations research application I developed in Java. It solves problems offline and shows every step of the solution and the verification of the result.</p>
+        <p class="stack">Java · Swing · Android SDK · MSIX</p>
+        <div class="row">
+          <a class="btn" href="https://apps.microsoft.com/detail/9P4HG2SSH326"><span lang="tr">Microsoft Store'da aç</span><span lang="en">Get it from Microsoft Store</span></a>
+          <button class="more" type="button" aria-expanded="false" aria-controls="denkivo-ayrinti"><span class="ac"><span lang="tr">Ayrıntılar</span><span lang="en">Details</span></span><span class="kapat"><span lang="tr">Kapat</span><span lang="en">Close</span></span></button>
+        </div>
+        <p class="since"><span lang="tr">Ekim 2026'dan beri yayında</span><span lang="en">Live since October 2026</span></p>
+      </div>
+      <div class="pic">
+        <img class="win" src="img/denkivo-windows-tr.webp" data-l="img/denkivo-windows-" width="1500" height="806" alt="" loading="lazy">
+      </div>
+    </div>
+    <div class="panel" id="denkivo-ayrinti"><div><div class="detail">
+      <div>
+      <ul lang="tr">
+              <li>Doğrusal programlama modellerini iki aşamalı, <span class="nb">Big-M</span>, dual ve sınırlı simpleks yöntemleriyle çözer ve sonuçları karşılaştırır</li>
+              <li>Tamsayılı programlama, taşıma, en kısa yol, en büyük akış, CPM/PERT, kuyruk ve oyun teorisi modellerini destekler</li>
+              <li>Windows ve Android sürümleri ortak bir Java çözücü kullanır; Android sürümü kapalı test aşamasındadır</li>
+            </ul>
+            <ul lang="en">
+              <li>Solves linear programming models with the two-phase, <span class="nb">Big-M</span>, dual and bounded simplex methods and compares the results</li>
+              <li>Supports integer programming, transportation, shortest path, maximum flow, CPM/PERT, queueing and game theory models</li>
+              <li>The Windows and Android versions use a common Java solver; the Android version is in closed testing</li>
+            </ul>
+      </div>
+      <div class="phones">
+        <div class="phone"><img src="img/denkivo-solution-tr.webp" data-l="img/denkivo-solution-" width="560" height="996" alt="" loading="lazy"></div>
+        <div class="phone"><img src="img/denkivo-chart-tr.webp" data-l="img/denkivo-chart-" width="560" height="996" alt="" loading="lazy"></div>
+      </div>
+    </div></div></div>
+  </article>
+
+  <article class="app monilivo" id="monilivo">
+    <div class="head">
+      <div class="txt">
+        <h3><img src="img/monilivo-icon.webp" width="56" height="56" alt="">Monilivo</h3>
+        <p class="lead" lang="tr">C#, .NET ve WPF ile geliştirdiğim Windows uygulaması. Birden fazla monitörün parlaklık, kontrast, çözünürlük ve yerleşim ayarlarını tek pencereden yönetir.</p>
+        <p class="lead" lang="en">A Windows application I developed with C#, .NET and WPF. It manages the brightness, contrast, resolution and layout of multiple monitors from a single window.</p>
+        <p class="stack">C# · .NET 10 · WPF · Win32 · DDC/CI · WMI</p>
+        <div class="row">
+          <a class="btn" href="https://apps.microsoft.com/detail/9N65SXMTN438"><span lang="tr">Microsoft Store'da aç</span><span lang="en">Get it from Microsoft Store</span></a>
+          <button class="more" type="button" aria-expanded="false" aria-controls="monilivo-ayrinti"><span class="ac"><span lang="tr">Ayrıntılar</span><span lang="en">Details</span></span><span class="kapat"><span lang="tr">Kapat</span><span lang="en">Close</span></span></button>
+        </div>
+        <p class="since"><span lang="tr">Ekim 2026'dan beri yayında</span><span lang="en">Live since October 2026</span></p>
+      </div>
+      <div class="pic">
+        <img class="win" src="img/monilivo-main-tr.webp" data-l="img/monilivo-main-" width="1264" height="881" alt="" loading="lazy">
+      </div>
+    </div>
+    <div class="panel" id="monilivo-ayrinti"><div><div class="detail">
+      <div>
+      <ul lang="tr">
+              <li>Harici monitörlerin donanım ayarlarını DDC/CI, dizüstü bilgisayar ekranının parlaklığını WMI üzerinden yönetir</li>
+              <li>Işık profillerini ve göz konforu filtresini belirlenen saatlerde otomatik olarak değiştirir</li>
+              <li>Ekran ayarı uygulanamazsa önceki ayarlara otomatik olarak döner</li>
+            </ul>
+            <ul lang="en">
+              <li>Controls the hardware settings of external monitors over DDC/CI and laptop screen brightness through WMI</li>
+              <li>Switches lighting profiles and the eye comfort filter automatically at set times</li>
+              <li>Restores the previous settings automatically if a display change fails</li>
+            </ul>
+      </div>
+      <img class="win" src="img/monilivo-schedule-tr.webp" data-l="img/monilivo-schedule-" width="1084" height="861" alt="" loading="lazy">
+    </div></div></div>
+  </article>
+  </div>
+</section>
+
+<section class="plain" id="teknolojiler">
+  <div class="wrap">
+    <h2><span lang="tr">Teknolojiler</span><span lang="en">Technologies</span></h2>
+    <dl class="tech">
+      <div><dt>C#, .NET, WPF, XAML</dt><dd><span lang="tr">Monilivo ve biyoreaktör kontrol yazılımı</span><span lang="en">Monilivo and the bioreactor control software</span></dd></div>
+      <div><dt>Java, Android SDK</dt><dd><span lang="tr">Denkivo'nun Windows ve Android sürümleri</span><span lang="en">Denkivo on Windows and Android</span></dd></div>
+      <div><dt>Unity</dt><dd>Starlit Arrows</dd></div>
+      <div><dt>ASP.NET Core, SQL Server</dt><dd><span lang="tr">Üniversitede geliştirdiğim gemi ve liman takip projesi</span><span lang="en">Ship and port tracking project developed at university</span></dd></div>
+      <div><dt>SQLite</dt><dd><span lang="tr">Biyoreaktör yazılımının süreç kayıtları</span><span lang="en">Process records of the bioreactor software</span></dd></div>
+      <div><dt>Python</dt><dd><span lang="tr">Yüksek lisans kapsamındaki makine öğrenmesi çalışmaları</span><span lang="en">Machine learning studies in my master's degree</span></dd></div>
+    </dl>
+    <div class="open-source">
+      <div>
+        <h3>URL Shortener &amp; Analytics</h3>
+        <p class="stack">Go · PostgreSQL · Redis · Prometheus · Docker</p>
+      </div>
+      <div>
+        <p><span lang="tr">Go ile geliştirdiğim açık kaynaklı bağlantı kısaltma servisi. Bağlantıları PostgreSQL veritabanında saklar, yönlendirmelerde Redis önbelleğini kullanır ve tıklama sayılarını kaydeder.</span><span lang="en">An open source link shortening service I developed in Go. It stores links in a PostgreSQL database, uses a Redis cache for redirects and records click counts.</span></p>
+        <div class="row"><a class="btn" href="https://github.com/MehmetEminHakkoymaz/URL_Shortener-Analystics"><span lang="tr">Kodu GitHub'da aç</span><span lang="en">View the code on GitHub</span></a></div>
+        <p class="note"><span lang="tr">Starlit Arrows, Denkivo ve Monilivo'nun kaynak kodları gizlidir.</span><span lang="en">The source code of Starlit Arrows, Denkivo and Monilivo is private.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer id="iletisim">
+  <div class="wrap">
+    <h2><span lang="tr">İletişim</span><span lang="en">Contact</span></h2>
+    <p><span lang="tr">Benimle e-posta veya LinkedIn üzerinden iletişime geçebilirsiniz.</span><span lang="en">You can contact me by email or on LinkedIn.</span></p>
+    <p><a class="mail" href="mailto:mehmeteminhakkoymaz@gmail.com">mehmeteminhakkoymaz@gmail.com</a></p>
+    <div class="row">
+      <a class="btn" href="mailto:mehmeteminhakkoymaz@gmail.com"><span lang="tr">E-posta gönder</span><span lang="en">Send an email</span></a>
+      <a class="btn line" href="https://www.linkedin.com/in/mehmeteminhakkoymaz">LinkedIn</a>
+      <a class="btn line" href="https://github.com/MehmetEminHakkoymaz">GitHub</a>
+    </div>
+    <p class="small">© 2026 Mehmet Emin Hakkoymaz, Hakkoymaz Studio · <a href="starlit-arrows/privacy/"><span lang="tr">Starlit Arrows gizlilik politikası</span><span lang="en">Starlit Arrows privacy policy</span></a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const root = document.documentElement;
+  const apply = () => {
+    for (const i of document.querySelectorAll('img[data-l]')) {
+      const src = i.dataset.l + root.lang + '.webp';
+      if (i.getAttribute('src') !== src) i.src = src;
+    }
+  };
+  document.getElementById('dil').addEventListener('click', () => {
+    root.lang = root.lang === 'tr' ? 'en' : 'tr';
+    try { localStorage.setItem('lang', root.lang); } catch {}
+    apply();
+  });
+  apply();
+
+  // Kartlar ekrana girdikçe yerine kayar.
+  const reveal = new IntersectionObserver(list => {
+    for (const e of list) if (e.isIntersecting) { e.target.classList.add('geldi'); reveal.unobserve(e.target); }
+  }, { rootMargin: '0px 0px -12% 0px' });
+  for (const el of document.querySelectorAll('.app, .open-source')) reveal.observe(el);
+
+  // Uygulama kartı: tıklayınca ayrıntılar açılır. Mağaza bağlantısı ve açık ayrıntı alanı kartı kapatmaz.
+  const toggle = (app, open) => {
+    app.classList.toggle('open', open);
+    app.querySelector('.more').setAttribute('aria-expanded', open);
+  };
+  for (const app of document.querySelectorAll('.app')) app.addEventListener('click', e => {
+    if (e.target.closest('a, .panel') || String(getSelection())) return;
+    toggle(app, !app.classList.contains('open'));
+  });
+  const openById = id => {
+    const app = document.getElementById(id);
+    if (app?.matches('.app')) toggle(app, true);
+  };
+  for (const a of document.querySelectorAll('.desk a')) a.addEventListener('click', () => openById(a.hash.slice(1)));
+  openById(location.hash.slice(1));
+
+  // Üst çubuk, mavi alan bitince beyaza döner.
+  const bar = document.querySelector('.bar');
+  new IntersectionObserver(([e]) => bar.classList.toggle('white', !e.isIntersecting), { rootMargin: '-80px 0px 0px 0px' })
+    .observe(document.querySelector('.hero'));
+}
+</script>
+</body>
+</html>
