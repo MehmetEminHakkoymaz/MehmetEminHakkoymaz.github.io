@@ -4,6 +4,7 @@ Mehmet Emin Hakkoymaz'ın kişisel sitesi (profil, deneyim, eğitim, uygulamalar
 
 - `index.html`, `style.css`: sayfa. Uygulama kartları tıklanınca açılır, kaydırdıkça yerine gelir. Her metin Türkçe ve İngilizce yazılı; `?lang=en` İngilizce açar.
 - `img/`: uygulama ekran görüntüleri. Adı `-tr` / `-en` ile bitenler dile göre değişir.
+- `cv/`: indirilebilen CV (TR, EN). Telefon numarası içermez.
 - `app-ads.txt`: Google AdMob (Starlit Arrows) için gerekli. Kökte kalmalı, silinmemeli.
 
 Yerelde açmak için:

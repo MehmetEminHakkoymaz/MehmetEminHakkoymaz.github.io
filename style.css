@@ -179,6 +179,8 @@ footer .small { font-size: 15px; margin-top: 56px; }
 @media (max-width: 720px) {
   .links { display: none; }
   #dil { margin-inline-start: auto; }
+  .intro .row { gap: 8px; }
+  .intro .btn { padding-inline: 15px; }
   .desk { aspect-ratio: 1180 / 790; width: calc(100% - 24px); margin-top: 16px; }
   .s1 { width: 66%; bottom: 30%; --neck: 12vw; }
   .s2 { left: 42%; width: 54%; bottom: 20%; z-index: 2; --neck: 6vw; }
